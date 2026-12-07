@@ -2,16 +2,16 @@
   "mshv": "2A202603380",
   "status": {
     "CP1": "ok",
-    "CP2": "todo: TODO CP2: project",
-    "CP3": "todo: TODO CP3: rot_z",
-    "CP4": "todo: TODO CP4: pole_residuals",
+    "CP2": "ok",
+    "CP3": "ok",
+    "CP4": "ok",
     "CP5": "todo: TODO CP5: estimate_tau"
   },
   "starter_sha256": {
     "__init__.py": "8754b090e21a8198e5b31cacd53bcee3a65a0ff2e2ef552c547654eac282e226",
-    "camera.py": "0f9d1d978f958d532aa2629cc333afe65c51b5ff01a86586fcd7a39486895feb",
-    "extrinsics.py": "62ca8d6890d185dc47d863d8fe139f83cdcf7f89dcc750fc7d6c34bce0f7d3c5",
-    "frames.py": "8c203da4db6b90e38579a8c225c3cd3acefd8b199b5f5d0de0f5e1a164f30ab3",
+    "camera.py": "a4a562d2bba9259ae1852f0626ab549f94eee038313522222d696762c21ac902",
+    "extrinsics.py": "48541048910373a27a22519d02e7d4ae5f3c2957cfe29c42a8003086d9c0a388",
+    "frames.py": "23ae6f31dee121f4197b419fa11cb1a798d50edd97d5c68ab94dd7130ac4da43",
     "sensors.py": "138b544ed1cf46b754160aaa15667bc751e1f595607cb0a0fb1292920110554c",
     "timing.py": "2ab59db73c63f9287e415c8ad3252bb7dd597e8d7d5acdd20f28a40b8829b0cf"
   },
