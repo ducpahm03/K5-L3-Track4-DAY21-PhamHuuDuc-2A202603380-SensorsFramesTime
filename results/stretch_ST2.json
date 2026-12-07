@@ -1,0 +1,37 @@
+{
+  "mshv": "2A202603380",
+  "cp5_estimate_tau_ms": 113.25,
+  "wall_local_xcorr": {
+    "n_intervals": 206,
+    "tau_xcorr_ms": 112.5,
+    "tau_rmse_ms": 112.5,
+    "peak_cosine_corr": 0.9993223078879684,
+    "peak_pearson_corr": 0.9991746452210811,
+    "min_rmse_rad_s": 0.024032179830361128,
+    "diff_vs_cp5_ms": -0.75
+  },
+  "poles_kabsch_xcorr": {
+    "n_intervals": 206,
+    "tau_xcorr_ms": 118.0,
+    "tau_rmse_ms": 118.0,
+    "peak_cosine_corr": 0.9994273464731448,
+    "peak_pearson_corr": 0.9993036297601107,
+    "min_rmse_rad_s": 0.022119846511043414,
+    "diff_vs_cp5_ms": 4.75
+  },
+  "observability_ablation": {
+    "S0_to_S2_no_rotation": {
+      "n_intervals": 160,
+      "tau_xcorr_ms": 250.0,
+      "peak_cosine_corr": 0.2282492715246091,
+      "rmse_range_rad_s": 0.0027203039430389337
+    },
+    "S3_constant_plateau_only": {
+      "n_intervals": 28,
+      "tau_xcorr_ms": 245.0,
+      "peak_cosine_corr": 0.9994462911810156,
+      "corr_range": 8.04607199313967e-05,
+      "rmse_range_rad_s": 0.0036834066620813483
+    }
+  }
+}
